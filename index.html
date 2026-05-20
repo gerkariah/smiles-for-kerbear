@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Smiles for Ker'Bear</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Math -->
+    <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+
+    <!-- floating clouds -->
+    <div class="cloud"></div>
+    <div class="cloud two"></div>
+    <div class="cloud three"></div>
+
+    <!-- floating hearts -->
+    <div class="heart one"></div>
+    <div class="heart two"></div>
+    <div class="heart three"></div>
+
+    <!-- HERO IMAGE -->
+    <div class="hero-frame">
+        <img src="kerbear.png" alt="S.Miles and Ker'Bear">
+    </div>
+
+    <!-- MAIN -->
+    <div class="container">
+
+        <h1>Smiles for Ker'Bear</h1>
+
+        <div class="subtitle">
+            — a chronicle by your lil brother —
+        </div>
+
+        <div class="tiny-note">
+            every time I thought of you
+        </div>
+
+        <div class="timeline" id="timeline"></div>
+
+        <div class="footer">
+            — built by S.Miles ♡ —
+        </div>
+
+    </div>
+
+    <!-- add memory -->
+    <button class="add-btn" onclick="openModal()">+</button>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+
+        <div class="modal-content">
+
+            <span class="close" onclick="closeModal()">✕</span>
+
+            <!-- LOGIN -->
+
+            <div id="loginBox">
+
+                <h3>S.Miles Access Only</h3>
+
+                <input id="user" placeholder="username">
+
+                <input id="pass" type="password" placeholder="password">
+
+                <button onclick="login()">
+                    Enter Archive
+                </button>
+
+            </div>
+
+
+            <!-- CREATE MEMORY -->
+
+            <div id="postBox" style="display:none;">
+
+                <input id="title" placeholder="memory title">
+
+                <input id="desc" placeholder="tiny description">
+
+                <textarea id="body" class="editor"
+                    placeholder="Write a memory, letter, thought, or something you never sent...">
+                </textarea>
+
+                <button onclick="submitPost()">
+                    Save Memory
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- spotlight -->
+
+    <div class="spotlight-overlay" id="spotlight">
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
